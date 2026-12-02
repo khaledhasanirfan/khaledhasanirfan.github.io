@@ -1,0 +1,156 @@
+{
+  "verifiedOn": "2026-12-02",
+  "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-032-45211-5_24",
+  "publisherSource": "https://link.springer.com/chapter/10.1007/978-3-032-45211-5_24",
+  "title": "Comparative Study of Web3 Vs Web2 Social Media: Evaluating UX and Determining Impactful UX Parameters",
+  "authors": [
+    "Khaled Hasan",
+    "Alisha Kabir",
+    "Hafsah Chowdhury",
+    "Md Rashid Ul Islam",
+    "Adib Hossain",
+    "Muhammad Nazrul Islam"
+  ],
+  "publisherCitationYear": 2027,
+  "firstOnline": "2026-12-01",
+  "pages": "340-352",
+  "series": "Communications in Computer and Information Science",
+  "volume": "3269",
+  "book": "Human-Computer Interaction for Sustainable Future",
+  "conference": "HCI-E 2025",
+  "type": "Conference paper (proceedings chapter)",
+  "publisherAccessNotice": "This is a preview of subscription content; no open-access or free-PDF claim added.",
+  "verification": "Springer citation metadata and Cite this paper section confirm 2027, author order, volume, and pages. Crossref published-online date and Springer First Online agree on 2026-12-01.",
+  "crossref": {
+    "title": [
+      "Comparative Study of Web3 Vs Web2 Social Media: Evaluating UX and Determining Impactful UX Parameters"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0009-9392-247X",
+        "authenticated-orcid": false,
+        "given": "Khaled",
+        "family": "Hasan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-6437-5010",
+        "authenticated-orcid": false,
+        "given": "Alisha",
+        "family": "Kabir",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0003-4598-383X",
+        "authenticated-orcid": false,
+        "given": "Hafsah",
+        "family": "Chowdhury",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-6554-0764",
+        "authenticated-orcid": false,
+        "given": "Md",
+        "family": "Rashid Ul Islam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-1322-1043",
+        "authenticated-orcid": false,
+        "given": "Adib",
+        "family": "Hossain",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7189-4879",
+        "authenticated-orcid": false,
+        "given": "Muhammad Nazrul",
+        "family": "Islam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "type": "book-chapter",
+    "container-title": [
+      "Communications in Computer and Information Science",
+      "Human-Computer Interaction for Sustainable Future"
+    ],
+    "publisher": "Springer Nature Switzerland",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2027
+        ]
+      ]
+    },
+    "page": "340-352",
+    "ISBN": [
+      "9783032452108",
+      "9783032452115"
+    ],
+    "URL": "https://doi.org/10.1007/978-3-032-45211-5_24"
+  }
+}
