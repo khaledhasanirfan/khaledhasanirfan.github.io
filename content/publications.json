@@ -1,5 +1,31 @@
 [
   {
+    "id": "web3-ux",
+    "title": "Comparative Study of Web3 Vs Web2 Social Media: Evaluating UX and Determining Impactful UX Parameters",
+    "authors": [
+      "Khaled Hasan",
+      "Alisha Kabir",
+      "Hafsah Chowdhury",
+      "Md Rashid Ul Islam",
+      "Adib Hossain",
+      "Muhammad Nazrul Islam"
+    ],
+    "year": 2027,
+    "status": "published",
+    "type": "conference",
+    "venue": "Human-Computer Interaction for Sustainable Future (HCI-E 2025), Communications in Computer and Information Science",
+    "publisher": "Springer, Cham",
+    "doi": "10.1007/978-3-032-45211-5_24",
+    "pages": "340-352",
+    "volume": "3269",
+    "articleNumber": null,
+    "summary": "A comparison of Web3 and Web2 social media across nine UX factors, combining a 20-participant study, System Usability Scale evaluation, and PLS-SEM analysis.",
+    "selected": true,
+    "source": "https://api.crossref.org/works/10.1007/978-3-032-45211-5_24",
+    "publishedOnline": "2026-12-01",
+    "citationNote": "Published online 1 December 2026; Springer citation year: 2027."
+  },
+  {
     "id": "adaptive-banking",
     "title": "Adaptive User Interface for Mobile Banking Apps: Enhancing UX through Machine Learning",
     "authors": [
